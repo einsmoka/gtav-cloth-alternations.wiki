@@ -1,6 +1,6 @@
 # Meta files
 
-Further explanation in the Meta file folder.
+Further explanation in the /META FILES folder.
 
 
 ## first_person_alternates.meta
