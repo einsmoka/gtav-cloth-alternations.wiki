@@ -1,10 +1,12 @@
-GTAV clothing alternations / alternative models
+# GTAV clothing alternations / alternative models
 
-What are alternative model used for?
+## What are alternative model used for?
 Mainly they used for X cases.
 
-First person model
-
+### First person model
+Most People know about this, and this is by far the biggest usecase. It is used to avoid blocking the view in 1st person view. 
+`Example:` When a modded Hoodie with the Hood up is viewed in 1st Person, the Hood is seen or blocks the view completely. So gta has a alternative model, which is only seen by the user in first person. This alternative model has no hood.
+Picture1 Picture2
 
 first_person_alternates.meta
 
