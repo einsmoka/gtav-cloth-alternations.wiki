@@ -4,6 +4,8 @@
 Mainly they used for X cases.
 
 
+***
+
 ### First person model
 Most People know about this, and this is by far the biggest usecase. It is used to avoid blocking the view in 1st person view.
  
