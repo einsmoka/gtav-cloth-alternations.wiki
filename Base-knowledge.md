@@ -1,37 +1,55 @@
 # GTAV clothing alternations / alternative models
 
-## What are alternative model used for?
-Mainly they used for X cases.
+# What are alternative model used for?
+Mainly they used for 2 cases. But They can be used for more. A specific alternation number doesn't have a dedicated usecase. It all comes down to the point of how its setup.
+
+
+
+
+## First person model
+
+Most People know about this, and this is by far the biggest usecase. It is used to avoid blocking the view in 1st person view.
+
+Example:
+```
+When a modded Hoodie with the Hood up is viewed in 1st Person, the Hood is seen or blocks the view completely. 
+So gta has a alternative model, which is only seen by the user in first person. 
+This alternative model has no hood. 
+```
+
+`[Picture1]` `[Picture2]`
+
+Usually those models are known with the `_1` ending. But just because a Drawable ends with it, it doesn't has to be a 1st person model.
+
+
+## Avoid clipping
+
+### Cut Hair for Masks
+
+Noticed that that original Masks and Hair almost never clip or collide? Well, because they don't. Some might noticed, that some Hairs have Drawables up to _3. One of those alternative models is for masks. Those models are slightly edited to avoid clipping. This has nothing to do with Hairbones and is just an extra model.
+
+Example:
+```
+When you wear a Hockey mask and an Afro the Hair gets slightly pushed back.
+```
+
+`[Picture1]` `[Picture2]`
+
+
+### Hood Hair
+
+Aigan, noticed that that original Hair styles and Hoodies almost don't clip or collide, even with big Hairstyles? Just like the cut hair model for Masks, there are different models for the Hairstyles that usually clip through the Hood. That's why modded Hair replaces work with Hoddies and addon dont.
+
+Example:
+```
+When you wear a Hoodie with the hood up and an Afro the Hair gets pushed down.
+```
+
+`[Picture1]` `[Picture2]`
+
+
+
+
 
 
 ***
-
-### First person model
-Most People know about this, and this is by far the biggest usecase. It is used to avoid blocking the view in 1st person view.
- 
-`Example:` _When a modded Hoodie with the Hood up is viewed in 1st Person, the Hood is seen or blocks the view completely. So gta has a alternative model, which is only seen by the user in first person. This alternative model has no hood._
-
-[Picture1] [Picture2]
-
-
-first_person_alternates.meta
-
-If you have a clothing with a first person model. (ussually _1 is used for a first person model)
-
-Example:
-Used to fix components that block your sight in first person.
-
-pedalternatevariations.meta
-
-If you want some clothes to have an alternative model. ( _number after the name of drawable) You can set what alternation gets set when a specific component is set.
-
-Example:
-You created a mask that clips through hoodies with a hood thats up. Now you can create a different model which fits in the hood and configure if you combine those clothes the alternative model, which doesn't clip throu, will be shown.
-
-first_person.meta
-
-If you want specific first person filters set when you wear a choosen component.
-
-Example:
-You added new glasses, but unlike original glasses, you dont get those colorspecific filter. With this file you can set those filters and more.
-
