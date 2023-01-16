@@ -15,3 +15,8 @@ meta: {
   stream/first_person.meta: PED_FIRST_PERSON_ASSET_DATA
 }
 ```
+
+
+## Stream folder
+
+Add the .meta files here.
