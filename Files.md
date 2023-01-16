@@ -1,3 +1,8 @@
+# Meta files
+
+Further explanation in the Meta file folder.
+
+
 ## first_person_alternates.meta
 If you have a clothing with a first person model. (ussually _1 is used for a first person model)
 
