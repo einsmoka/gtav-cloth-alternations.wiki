@@ -8,7 +8,7 @@ Most People know about this, and this is by far the biggest usecase. It is used 
  
 `Example:` _When a modded Hoodie with the Hood up is viewed in 1st Person, the Hood is seen or blocks the view completely. So gta has a alternative model, which is only seen by the user in first person. This alternative model has no hood._
 
-Picture1 Picture2
+[Picture1] [Picture2]
 
 first_person_alternates.meta
 
