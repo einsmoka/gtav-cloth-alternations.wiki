@@ -1,4 +1,4 @@
-# GTAV clothing alternations / alternative models
+GTAV clothing alternations / alternative models
 
 # What are alternative model used for?
 Mainly they used for 2 cases. But They can be used for more. A specific alternation number doesn't have a dedicated usecase. It all comes down to the point of how its setup.
