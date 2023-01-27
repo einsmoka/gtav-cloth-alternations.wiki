@@ -35,7 +35,6 @@ dlc.rpf\
 ├─ common\
 │  ├─ data\
 │  │  ├─ pedalternatevariations.meta
-│  │  │  
 │  │  ├─ effects\
 │  │  │  ├─ peds\
 │  │  │  │  ├─ first_person.meta
