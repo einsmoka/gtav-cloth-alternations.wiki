@@ -26,7 +26,7 @@ Add the .meta files here.
 The Folder structure should then look like this:
 
 ```
-NAME/
+NAME\
 ├─ fxmanifest.lua
 ├─ mp_m_freemode_01_mp_m_NAME.meta
 ├─ mp_f_freemode_01_mp_f_NAME.meta
@@ -34,12 +34,12 @@ NAME/
 ├─ first_person_alternates.meta
 ├─ pedalternatevariations.meta
 │
-├─ stream/
-│  │  ├─ mp_m_freemode_01_mp_m_NAME/
+├─ stream\
+│  │  ├─ mp_m_freemode_01_mp_m_NAME\
 │  │  │  ├─ jbib_000_u.ydd
 │  │  │  ├─ jbib_diff_000_a_uni.ytd
 │  │  ├─ mp_m_freemode_01_mp_m_NAME.ymt
-│  │  ├─ mp_f_freemode_01_mp_f_NAME/
+│  │  ├─ mp_f_freemode_01_mp_f_NAME\
 │  │  │  ├─ jbib_000_u.ydd
 │  │  │  ├─ jbib_diff_000_a_uni.ytd
 │  │  ├─ mp_f_freemode_01_mp_f_NAME.ymt
