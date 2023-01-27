@@ -40,7 +40,6 @@ NAME\
 │  │  ├─ mp_f_freemode_01_mp_f_NAME.ymt
 │  ├─ mp_m_freemode_01_mp_m_NAME.meta
 │  ├─ mp_f_freemode_01_mp_f_NAME.meta
-│  │  
 │  ├─ first_person.meta
 │  ├─ first_person_alternates.meta
 │  ├─ pedalternatevariations.meta
