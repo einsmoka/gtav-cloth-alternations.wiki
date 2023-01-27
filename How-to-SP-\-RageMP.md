@@ -1,5 +1,6 @@
+# WIP
 
-## fxmanifest.lua
+## content.xml
 
 Add those lines to your `files {` section.
 
@@ -32,19 +33,26 @@ The Folder structure should then look like this:
 ```
 dlc.rpf\
 ├─ common\
+│  ├─ data\
+│  │  ├─ pedalternatevariations.meta
+│  │  │  
+│  │  ├─ effects\
+│  │  │  ├─ peds\
+│  │  │  │  ├─ first_person.meta
+│  │  │  │  ├─ first_person_alternates.meta
 ├─ x64\
-│  │  ├─ models\
-│  │  │  ├─ cdimages\
-│  │  │  │  ├─ NAME_male.rpf\
-│  │  │  │  │  ├─ mp_m_freemode_01_mp_m_NAME\
-│  │  │  │  │  │  ├─ jbib_000_u.ydd
-│  │  │  │  │  │  ├─ jbib_diff_000_a_uni.ytd
-│  │  │  │  │  ├─ mp_m_freemode_01_mp_m_NAME.ymt
-│  │  │  │  ├─ NAME_female.rpf\
-│  │  │  │  │  ├─ mp_f_freemode_01_mp_m_NAME\
-│  │  │  │  │  │  ├─ jbib_000_u.ydd
-│  │  │  │  │  │  ├─ jbib_diff_000_a_uni.ytd
-│  │  │  │  │  ├─ mp_f_freemode_01_mp_m_NAME.ymt
+│  ├─ models\
+│  │  ├─ cdimages\
+│  │  │  ├─ NAME_male.rpf\
+│  │  │  │  ├─ mp_m_freemode_01_mp_m_NAME\
+│  │  │  │  │  ├─ jbib_000_u.ydd
+│  │  │  │  │  ├─ jbib_diff_000_a_uni.ytd
+│  │  │  │  ├─ mp_m_freemode_01_mp_m_NAME.ymt
+│  │  │  ├─ NAME_female.rpf\
+│  │  │  │  ├─ mp_f_freemode_01_mp_m_NAME\
+│  │  │  │  │  ├─ jbib_000_u.ydd
+│  │  │  │  │  ├─ jbib_diff_000_a_uni.ytd
+│  │  │  │  ├─ mp_f_freemode_01_mp_m_NAME.ymt
 ├─ content.xml
 ├─ setup2.xml
 ```
