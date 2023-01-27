@@ -13,9 +13,9 @@ files {
 
 data_file 'SHOP_PED_APPAREL_META_FILE' 'mp_m_freemode_01_mp_m_NAME.meta'
 data_file 'SHOP_PED_APPAREL_META_FILE' 'mp_f_freemode_01_mp_m_NAME.meta'
-IDK_file 'PED_FIRST_PERSON_ASSET_DATA' 'first_person.meta'
-IDK_file 'PED_FIRST_PERSON_ALTERNATE_DATA' 'first_person_alternates.meta'
-IDK_file 'ALTERNATE_VARIATIONS_FILE' 'pedalternatevariations.meta'
+data_file 'PED_FIRST_PERSON_ASSET_DATA' 'first_person.meta'
+data_file 'PED_FIRST_PERSON_ALTERNATE_DATA' 'first_person_alternates.meta'
+data_file 'ALTERNATE_VARIATIONS_FILE' 'pedalternatevariations.meta'
 ```
 
 
