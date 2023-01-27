@@ -43,5 +43,4 @@ NAME\
 │  │  ├─ jbib_000_u.ydd
 │  │  ├─ jbib_diff_000_a_uni.ytd
 │  ├─ mp_f_freemode_01_mp_f_NAME.ymt
-
 ```
