@@ -33,7 +33,6 @@ NAME\
 ├─ first_person.meta
 ├─ first_person_alternates.meta
 ├─ pedalternatevariations.meta
-│
 ├─ stream\
 │  ├─ mp_m_freemode_01_mp_m_NAME\
 │  │  ├─ jbib_000_u.ydd
