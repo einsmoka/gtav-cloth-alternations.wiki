@@ -1,4 +1,3 @@
-# WIP
 
 ## content.xml
 
