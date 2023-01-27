@@ -26,15 +26,15 @@ Add the .meta files here.
 The Folder structure should then look like this:
 
 ```
-NAME/
-├─ stream/
-│  ├─ ped_male.rpf/
-│  │  ├─ mp_m_freemode_01_mp_m_NAME/
+NAME\
+├─ stream\
+│  ├─ ped_male.rpf\
+│  │  ├─ mp_m_freemode_01_mp_m_NAME\
 │  │  │  ├─ jbib_000_u.ydd
 │  │  │  ├─ jbib_diff_000_a_uni.ytd
 │  │  ├─ mp_m_freemode_01_mp_m_NAME.ymt
-│  ├─ ped_female.rpf/
-│  │  ├─ mp_f_freemode_01_mp_f_NAME/
+│  ├─ ped_female.rpf\
+│  │  ├─ mp_f_freemode_01_mp_f_NAME\
 │  │  │  ├─ jbib_000_u.ydd
 │  │  │  ├─ jbib_diff_000_a_uni.ytd
 │  │  ├─ mp_f_freemode_01_mp_f_NAME.ymt
