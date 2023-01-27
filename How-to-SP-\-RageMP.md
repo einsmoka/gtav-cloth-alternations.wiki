@@ -2,11 +2,13 @@
 
 ## content.xml
 
-Add following lines in the <dataFiles> & <contentChangeSets> section.
+Add following lines in the < dataFiles >  &  < contentChangeSets > section.
 
 So it kinda should look like this:
 
-<dataFiles>
+
+< dataFiles > - Section
+
 ```
 [...]
   <dataFiles>
@@ -34,7 +36,9 @@ So it kinda should look like this:
   </dataFiles>
 ```
 
-<contentChangeSets>
+
+< contentChangeSets >  - Section
+
 ```
 [...]
       <filesToEnable>
