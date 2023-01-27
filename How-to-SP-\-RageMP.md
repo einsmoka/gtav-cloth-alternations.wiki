@@ -2,21 +2,46 @@
 
 ## content.xml
 
-Add those lines to your `files {` section.
+Add following lines in the <dataFiles> & <contentChangeSets> section.
 
 So it kinda should look like this:
 
+<dataFiles>
 ```
-files {
-  'mp_m_freemode_01_mp_m_NAME.meta'
-  'mp_f_freemode_01_mp_m_NAME.meta'
-}
+[...]
+  <dataFiles>
+    <Item>
+      <filename>dlc_NAME:/common/data/effects/peds/first_person.meta</filename>
+      <fileType>PED_FIRST_PERSON_ASSET_DATA</fileType>
+      <overlay value="false" />
+      <disabled value="true" />
+      <persistent value="false" />
+    </Item>
+    <Item>
+      <filename>dlc_NAME:/common/data/effects/peds/first_person_alternates.meta</filename>
+      <fileType>PED_FIRST_PERSON_ALTERNATE_DATA</fileType>
+      <overlay value="false" />
+      <disabled value="true" />
+      <persistent value="false" />
+    </Item>
+    <Item>
+      <filename>dlc_NAMECRC:/common/data/pedalternatevariations.meta</filename>
+      <fileType>ALTERNATE_VARIATIONS_FILE</fileType>
+      <overlay value="false" />
+      <disabled value="true" />
+      <persistent value="false" />
+    </Item>
+  </dataFiles>
+```
 
-data_file 'SHOP_PED_APPAREL_META_FILE' 'mp_m_freemode_01_mp_m_NAME.meta'
-data_file 'SHOP_PED_APPAREL_META_FILE' 'mp_f_freemode_01_mp_m_NAME.meta'
-data_file 'PED_FIRST_PERSON_ASSET_DATA' 'first_person.meta'
-data_file 'PED_FIRST_PERSON_ALTERNATE_DATA' 'first_person_alternates.meta'
-data_file 'ALTERNATE_VARIATIONS_FILE' 'pedalternatevariations.meta'
+<contentChangeSets>
+```
+[...]
+      <filesToEnable>
+        <Item>dlc_NAME:/common/data/effects/peds/first_person.meta</Item>
+        <Item>dlc_NAME:/common/data/effects/peds/first_person_alternates.meta</Item>
+        <Item>dlc_NAMECRC:/common/data/pedalternatevariations.meta</Item>
+      </filesToEnable>
 ```
 
 
