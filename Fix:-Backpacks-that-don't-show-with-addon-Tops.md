@@ -52,7 +52,7 @@ In the pedalternatevariations.meta you have to add each affected Backpack model.
 And then add the < sourceAssets > to each alternation on which clothing you want it to show.
 In the < sourceAssets > you have to add your custom clothing DlcName, which compontent and id (because it isn't limited to tops, you can use it from head, hair up to Props) 
 
-Here is an universal template which i use:
+Here is an universal template i use:
 
 _!Keep in mind to this template just contains the setup for just 1 add-on top. If you have 128 Tops you need to have the < sourceAssets > 128 times, from 0 to 127!_
 
