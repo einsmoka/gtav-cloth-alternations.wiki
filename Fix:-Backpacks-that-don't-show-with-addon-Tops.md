@@ -1,5 +1,42 @@
 Some may know that some gta backpacks don't show with addon clothes.
 
+## Why?
+
+Some Backpacks (Duffelbag for example) have a empty base model. This causes to think, that the backpacks wont show. But this is wrong.
+The Backpacks use Alternate models to avoid clipping and better fitting for various of clothing combinations. 
+This is noticeable when looking at the files.
+Like this:
+
+Typically:
+```
+hand_000_u.ydd
+hand_diff_000_a_uni.ytd
+[...]
+```
+
+
+
+"Invisible":
+```
+hand_000_u.ydd
+hand_000_u_1.ydd
+...
+hand_000_u_28.ydd
+hand_diff_000_a_uni.ytd
+[...]
+```
+
+When looking at the _x files it is visible, that the models slightly change from number to number. Sometimes more or less.
+Some are for Naked, Hoodie, Jacket, with Armor, With Radio ... some models are only used for 1 specific Heist outfit.
+
+So there is a fitting model for everyone for every purpose.
+
+so...
+
+## How to fix that?
+
+### Method 1
+
 ... 
 WIP
 
