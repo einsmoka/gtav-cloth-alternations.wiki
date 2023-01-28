@@ -35,10 +35,26 @@ so...
 
 ## How to fix that?
 
-### Method 1
+### Method 1 : easy
+`Replace`
 
-... 
-WIP
+
+Just replace the affected backpacks with one of its alternate models.
+
+I recommend the alternations around ~16. Those models (most of the time) have a wider belt, so its a good universal model.
+
+___
+
+### Method 1 : advanced
+`Setup meta file`
+
+In the pedalternatevariations.meta you have to add each affected Backpack model. But each alternation ( _x value) on its own. 
+And then add the < sourceAssets > to each alternation on which clothing you want it to show.
+In the < sourceAssets > you have to add your custom clothing DlcName, which compontent and id (because it isn't limited to tops, you can use it from head, hair up to Props) 
+
+Here is an universal template which i use:
+
+_!Keep in mind to this template just contains the setup for just 1 add-on top. If you have 128 Tops you need to have the < sourceAssets > 128 times, from 0 to 127!_
 
 ```
         <Item>
